@@ -1,0 +1,23 @@
+REPORTE - ENLACES EN LINUX
+
+1) Diferencia entre enlace duro y enlace simbólico
+
+Un enlace duro (hard link) es una referencia directa al mismo inodo del
+archivo original. Ambos nombres apuntan al mismo contenido físico en el
+sistema de archivos. Por este motivo, comparten el mismo número de inodo.
+
+Un enlace simbólico (soft link) es un archivo especial que contiene la ruta
+al archivo original. Tiene un inodo propio y depende de la existencia del
+archivo al que apunta.
+
+2) ¿Qué sucede si se elimina el archivo original peliculas.txt?
+
+Si se elimina el archivo original peliculas.txt, el enlace duro continuará
+funcionando y el contenido seguirá siendo accesible, ya que el inodo no se
+elimina mientras exista al menos un enlace apuntando a él.
+
+3) ¿Qué sucede si se elimina el archivo original actores.txt?
+
+Si se elimina el archivo original actores.txt, el enlace simbólico quedará
+roto. El enlace seguirá existiendo, pero apuntará a una ruta inexistente y
+no se podrá acceder al contenido.

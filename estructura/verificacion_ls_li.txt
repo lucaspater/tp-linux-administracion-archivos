@@ -1,0 +1,7 @@
+Ejemplo de verificación de enlaces duros (ls -li):
+
+664148 -rw-r--r-- 2 steve.rogers superheroes 121 peliculas.txt
+664148 -rw-r--r-- 2 steve.rogers superheroes 121 steve.rogers_peliculas.txt
+
+Ambos archivos comparten el mismo inodo, lo que confirma que se trata
+de un enlace duro.
